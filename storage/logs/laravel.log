@@ -1,0 +1,12 @@
+[2026-12-24 15:05:05] local.ERROR: Maximum execution time of 60 seconds exceeded {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Maximum execution time of 60 seconds exceeded at C:/xampp/htdocs/RuangBumi_Laravel12/vendor/composer/ClassLoader.php:429)
+[stacktrace]
+#0 {main}
+"} 
+[2026-12-24 15:11:19] local.ERROR: Maximum execution time of 60 seconds exceeded {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Maximum execution time of 60 seconds exceeded at C:/xampp/htdocs/RuangBumi_Laravel12/vendor/laravel/framework/src/Illuminate/Support/Defer/DeferredCallbackCollection.php:10)
+[stacktrace]
+#0 {main}
+"} 
+[2026-12-24 16:02:19] local.ERROR: Maximum execution time of 60 seconds exceeded {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Maximum execution time of 60 seconds exceeded at C:/xampp/htdocs/RuangBumi_Laravel12/vendor/composer/ClassLoader.php:429)
+[stacktrace]
+#0 {main}
+"} 
